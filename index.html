@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anúncio de Evento</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .evento {
+            width: 400px;
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+            border-radius: 12px;
+            color: #000644;
+            background-image: url('https://images.unsplash.com/photo-1581091012184-5c08f6de34e1');
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+        }
+
+        .evento h1 {
+            font-size: 26px;
+            margin-bottom: 12px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+        }
+
+        .evento p {
+            font-size: 16px;
+            margin-bottom: 18px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .evento ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .evento ul li {
+            margin: 6px 0;
+            font-size: 15px;
+            font-weight: bold;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #ff4040;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .button:hover {
+            background-color: #e52e2e;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="evento">
+        <h1>Workshop Online: Programação Web</h1>
+        <p>📅 10 de Outubro de 2025 • ⏰ 19h00</p>
+        <ul>
+            <li>HTML e CSS na prática</li>
+            <li>Introdução ao JavaScript</li>
+            <li>Dicas para projetos reais</li>
+        </ul>
+        <a href="#" class="button">Inscreva-se Agora!</a>
+    </div>
+
+</body>
+
+</html>
